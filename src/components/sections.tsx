@@ -93,7 +93,7 @@ export function Hero({ c }: P) {
           </p>
           <h1
             id="hero-heading"
-            className="text-[18vw] font-semibold uppercase leading-[0.86] tracking-[-0.03em] md:text-[9.5vw]"
+            className="text-[18vw] font-semibold uppercase leading-[0.86] tracking-[-0.03em] md:text-[clamp(5rem,9.5vw,11rem)]"
           >
             Yangrae
             <br />
