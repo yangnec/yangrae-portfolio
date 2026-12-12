@@ -80,7 +80,7 @@ export const performance = {
 export const internationalProjects = {
   heading: "해외 음악 프로젝트",
   description:
-    "한국 아티스트의 해외 투어와 공연, 레코딩 현장에서 아티스트와 현지 팀 사이의 통역을 맡았습니다.",
+    "한국 아티스트의 해외 투어와 공연, 레코딩 현장에서 아티스트와 현지 팀 사이의 커뮤니케이션을 담당했습니다.",
   projects: [
     { title: "TXT 유럽 투어", role: "한영 통역" },
     { title: "ATEEZ 런던 콘서트", role: "한영 통역" },
