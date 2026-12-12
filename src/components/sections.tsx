@@ -258,7 +258,9 @@ export function Performance({ c }: P) {
       <Reveal className="grid gap-12 md:grid-cols-12">
         <div className="flex flex-col gap-6 md:col-span-5">
           <p className="text-xl leading-snug md:text-2xl">{c.performance.intro}</p>
-          <p className="text-sm leading-relaxed text-grey">{c.performance.note}</p>
+          {c.performance.note ? (
+            <p className="text-sm leading-relaxed text-grey">{c.performance.note}</p>
+          ) : null}
           <Photo src={c.site.images.performance} alt={c.ui.liveAlt} label={c.ui.livePhoto} ratio="aspect-[4/3]" className="mt-4" />
         </div>
 
@@ -590,7 +592,9 @@ export function About({ c }: P) {
               {c.ui.military}
             </p>
             <p className="text-sm text-paper/85">{c.about.military.detail}</p>
-            <p className="text-xs text-grey">{c.about.military.note}</p>
+            {c.about.military.note ? (
+              <p className="text-xs text-grey">{c.about.military.note}</p>
+            ) : null}
           </div>
         </div>
       </Reveal>

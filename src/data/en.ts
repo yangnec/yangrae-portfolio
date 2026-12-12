@@ -217,8 +217,8 @@ export const musicSummary = {
 export const performance = {
   heading: "Selected Performances & Venues",
   intro:
-    "DJ performances across more than 30 cities in the UK and Europe, from stadium VIP lounges to museum, club and radio settings.",
-  note: "Wembley Stadium and Tottenham Hotspur Stadium performances were VIP lounge sets, not main-stage appearances.",
+    "DJ performances across more than 30 cities in the UK and Europe, from stadiums to museums, clubs and radio.",
+  note: "",
   venues: [
     { name: "Wembley Stadium", location: "London", detail: "VIP Lounge DJ" },
     { name: "Tottenham Hotspur Stadium", location: "London", detail: "VIP Lounge DJ" },
@@ -277,9 +277,9 @@ export const creativeProjects = {
   },
   events: {
     title: "UK K-pop Nightlife Events",
-    roles: "Event Planning & Coordination Support · DJ",
+    roles: "Event Planning & Coordination · DJ",
     description:
-      "Supported the planning, coordination and delivery of K-pop nightlife events across multiple UK cities, while also performing as a DJ.",
+      "Planned and coordinated K-pop nightlife events across multiple UK cities, supported on-site delivery, and performed as a DJ.",
   },
   saba: {
     title: "SABA — Social Media & Marketing",
@@ -314,7 +314,7 @@ export const education = {
   teaching: [
     { org: "VibeLab", role: "Founder / Music Production Educator" },
     { org: "Mixroom", role: "DJ Instructor" },
-    { org: "JAM Practical Music Academy", role: "MIDI / Music Production Instructor" },
+    { org: "JAM Music Academy", role: "MIDI / Music Production Instructor" },
     { org: "Lion Music", role: "MIDI / Music Production Instructor" },
     { org: "ACE Studio — IMSTA FESTA Seoul 2026", role: "Demonstration Instructor" },
   ],
@@ -364,7 +364,7 @@ export const about = {
   ],
   military: {
     detail: "Korean Auxiliary Police Band — Bass Guitar",
-    note: "Not service in the regular Republic of Korea Army band.",
+    note: "",
   },
 };
 
